@@ -105,7 +105,7 @@ https://www.kaggle.com/datasets/arashnic/fitbit/versions/1?resource=download&sel
 2. 소프트웨어 및 생성형 AI 모델: Python 3.10, pandas 2.0.3, scikit-learn 1.3.0, Streamlit 1.28.0, ChatGPT-4o, Gemini 1.5 Pro
 
 ## 실행 방법
-code/main.py 실행. 필요한 라이브러리는 requirements.txt.
+code 폴더의 코드 실행. 필요한 라이브러리는 requirements.txt.
 
 ## 배포(선택)
 스트림릿 주소: https://ranforest.streamlit.app/
